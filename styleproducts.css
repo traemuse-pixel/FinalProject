@@ -1,0 +1,83 @@
+body{
+    background-image: url(FinalProjectImages/pngtree-dynamic-monochrome-illustration-explosive-action-rays-in-a-comic-book-inspired-image_13902307.png);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    background-position: 50% 80px;
+    background-color: darkcyan;
+}
+h1{
+    font-family: 'Science Gothic';
+    background-image: url(FinalProjectImages/flat-design-comics-style-background_23-2148802688.avif);
+    text-align: center;
+    height: 80px;
+    width: auto;
+    box-shadow: 5px 5px 10px black;
+    color: azure;
+}
+#container{
+    width: auto;
+    height: 1000px;
+    background-color: white;
+    background-size: 100%;
+    bottom: 0px;
+    margin-top:410px;
+}
+#top{
+    width: auto;
+    height: 80px;
+    background-image:url(FinalProjectImages/360_F_267057610_KKqX3RQRiZHt1YYPCBPuZyqE08kv7X0I.jpg);
+    top: 0;
+    display: flex;
+    flex-direction: row;
+    box-shadow: 5px 5px 10px black;
+}
+#header{
+    font-family: 'Science Gothic';
+    font-size: 50px;
+    margin-left: 25px;
+}
+button{
+    margin: 20px;
+    border: darkslategray inset 5px;
+    border-radius: 10px;
+    padding: 5px;
+    font-family: 'Science Gothic';
+    background-color: white;
+}
+#button1:hover{
+    scale: 1.05;
+    color: yellow;
+
+}
+#navbar{
+    flex-direction:row;
+    display: flex;
+    margin: 20px;
+    align-items: center;
+    justify-content: flex-end;
+    margin-left: auto;
+}
+#container{
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+
+}
+#Hero1{
+    background-color: green;
+    height: 300px;
+    width: auto;
+}
+#Hero2{
+    background-color: red;
+    height: 300px;
+    width: auto;
+}
+#Hero3{
+    background-color: blue;
+    height: 300px;
+    width: auto;
+}
+
+@media ()
