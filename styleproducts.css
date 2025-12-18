@@ -42,16 +42,14 @@ body{
 }
 button{
     margin: 20px;
-    border: darkslategray inset 5px;
+    border: white solid 3px;
     border-radius: 10px;
     padding: 5px;
     font-family: 'Science Gothic';
-    background-color: white;
+    background-color: lightgray;
 }
 #button1:hover{
     scale: 1.05;
-    color: yellow;
-
 }
 #navbar{
     flex-direction:row;
@@ -64,14 +62,15 @@ button{
 #container{
     padding: 20px;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 2fr));
+    gap: 40px;
 }
 #Hero1{
     color: black;
     display: flex;
+    gap: 5px;
     background-color: red;
-    height: 300px;
+    height: 320px;
     width: auto;
     padding: 5px;
     font-family: 'Science Gothic';
@@ -82,28 +81,133 @@ button{
     box-shadow: 5px 5px 10px ;
 }
 #image1{
-    height: 250px;
+    height: 200px;
     background-color: white;
-    width: 150px;
-    margin: 20px;
-    display: flex;
+    background-image:url(FinalProjectImages/2025_12_16_0w8_Kleki\ Background\ Removed.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 100px;
     text-align: center;
+    border-radius: 5px;
+    margin: 10px;
+}
+#image1:hover{
+    scale: 1.1;
+}
+#image2{
+    height: 200px;
+    background-color: white;
+    background-image:url(FinalProjectImages/Crater.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 100px;
+    text-align: center;
+    border-radius: 5px;
+    margin: 10px;
+}
+#image2:hover{
+    scale: 1.1;
+}
+#image3{
+    height: 200px;
+    background-color: white;
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 100px;
+    text-align: center;
+    border-radius: 5px;
+    margin: 10px;
 }
 #Heroname1{
     bottom: 0;
     margin: auto;
-    margin-top: 220px;
+    border: black 3px solid;
+    border-radius: 3px;
+    padding: 3px;
+    background-color: white;
+    text-align: center;
+    position: relative;
+    z-index: 1;
 }
 #info1{
-    background-color: lightgray;
-    width: 280px;
-    height: 200px;
+    background-color: cornflowerblue;
+    width: auto;
+    height: auto;
     margin: 20px;
-    padding: 5px;
     border: white solid 3px;
     border-radius: 5px;
     font-size: 12px;
+    padding: 5px;
+}
+    #request1{
+        bottom: 0;
+        border: white solid 3px;
+        background-color: red;
+        width: 75px;
+        height: 40px;
+        text-align: center;
+        border-radius: 5px;
+        color: white;
+        margin: auto;
+        margin-top:20px;
+        margin-bottom: auto;
+    }
+#request1:hover{
+    background-color: greenyellow;
+}
+#request2{
+    bottom: 0;
+    border: white solid 3px;
+    background-color: red;
+    width: 75px;
+    height: 40px;
+    text-align: center;
+    border-radius: 5px;
+    color: white;
+    margin: auto;
+    margin-top: 20px;
+    margin-bottom: auto;
+    }
+#request2:hover{
+    background-color: greenyellow;
+}
+#request3{
+    bottom: 0;
+    border: white solid 3px;
+    background-color: darkgray;
+    width: 75px;
+    height: 40px;
+    text-align: center;
+    border-radius: 5px;
+    color: white;
+    margin: auto;
+    margin-top:80px;
+    }
+#overlay{
+    background-color: rgba(0, 0, 0, 0.3);
+    position: relative;
+    z-index: 100;
 }
 @media (max-width:850px){
     body{background-image: url(FinalProjectImages/istockphoto-2188970467-612x612-fotor-20251215101830.png);}
 }
+@media (min-width:850px){
+    #Hero1{height: 400px;
+}}
+@media (min-width:850px){
+    #image1{height: 300px;
+            width: 150px;
+}}
+@media (min-width:850px){
+    #image2{height: 300px;
+            width: 150px;
+}}
+@media (min-width:850px){
+    #info1{
+        height: auto;
+        font-size: 10px;
+        width:300;
+}}
+@media (min-width:850px){
+    #request3{margin-top: 15px;
+}}
